@@ -1,4 +1,17 @@
 
+# 💫 Hi 👋, I'm Hooria Ahmad
+**A passionate ML Engineer**
+
+Email Me 👉 ✉️ **hooriaahmad213@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+
+- 🔭 **I’m currently working on:** Innovative real-world projects using Machine Learning and Python.
+- 🌱 **I’m currently learning:** Machine Learning, Artificial Intelligence, Deep Learning, and Data Science.
+- 👯 **I’m looking to collaborate on:** AI/ML projects, Python applications, and innovative technology solutions.
+- 🤔 **I’m looking for help with:**  Improving my ML skills, exploring advanced algorithms, and building production-ready applications.
+- 💬 **Ask me about:**  Python, Machine Learning, AI, Data Science, and Technology.
+- 📫 **How to reach me:** hooriaahmad213@gmail.com
+- 😄 **Pronouns:** Hooria Ahmad
+- ⚡ **Fun fact:** I love exploring new technologies and turning creative ideas into real-world solutions!
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/HooriaAhmad) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hooriaahmad213@gmail.com) 
 
